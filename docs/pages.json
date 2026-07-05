@@ -1,0 +1,17 @@
+[
+  {
+    "pageKey": "Home",
+    "title": "首页",
+    "url": "/"
+  },
+  {
+    "pageKey": "Book",
+    "title": "书籍详情",
+    "url": "/book/:bookId"
+  },
+  {
+    "pageKey": "Search",
+    "title": "搜索结果",
+    "url": "/search"
+  }
+]

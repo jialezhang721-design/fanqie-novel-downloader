@@ -1,0 +1,18 @@
+[[app]]
+name = "docker"
+cmd = "docker stats"
+autoRun = true
+port = 3000
+
+[[app]]
+name = "frontend"
+cmd = "cd frontend && pnpm install && pnpm dev"
+autoRun = true
+port = 5173
+public = true
+
+[[app]]
+name = "backend"
+cmd = "cd backend && pnpm install && pnpm dev"
+autoRun = true
+port = 3000

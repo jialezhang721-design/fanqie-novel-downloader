@@ -1,0 +1,8 @@
+{
+  "project_type": "web",
+  "sub_project_type": "",
+  "name": "番茄小说下载器",
+  "app_slug": "fanqie-novel-downloader",
+  "version_description": "完成公网部署配置与书籍搜索功能",
+  "preview_type": "mobile"
+}
